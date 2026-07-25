@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1051034010636302');// BM 1
+fbq('init', '1999642324008474'); // BM 2
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1593401115534429&ev=PageView&noscript=1"
+/></noscript>
+    <!-- End Meta Pixel Code -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Nagad Loan</title>
+<link data-n-head="ssr" data-hid="shortcut-icon" rel="shortcut icon" href="https://nagad.com.bd/_nuxt/icons/icon_64x64.f451ed.png">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  html { -webkit-text-size-adjust:100%; text-size-adjust:100%; touch-action:manipulation; }
+  * { touch-action:manipulation; margin:0; padding:0; box-sizing:border-box; }
+  :root { --orange: #F15A24; --deep-orange: #E04800; }
+  body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background: #f0f0f0;
+    color: #1a1a1a;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+  }
+
+  /* ===== FULL PAGE WATERMARK ===== */
+  .page-watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 340px;
+    height: 340px;
+    background-image: url('**************')
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.07;
+    pointer-events: none;
+    z-index: 400;
+  }
+
+  .top-header {
+    background: linear-gradient(90deg, #ff2d55 0%, #ff6b35 50%, #ff2d55 100%);
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  }
+  .top-header nav {
+	max-width: 1200px;
+	margin: 0 auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 25px;
+	padding: 0 20px;
+	text-wrap: nowrap;
+}
+  .top-header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .header-hero-block {
+    background: linear-gradient(160deg, #ff6a00 0%, var(--orange) 40%, var(--deep-orange) 80%, #b83500 100%);
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 24px;
+  }
+
+  /* Header watermark - top right behind bell */
+  .header-watermark {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 210px;
+    height: 210px;
+    background-image: url('***************')
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.28;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .header-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px 12px;
+  }
+  .logo-text h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: white;
+    line-height: 1;
+    letter-spacing: -1px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .logo-text p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.88);
+    margin-top: 2px;
+  }
+  .bell-icon {
+    width: 50px; height: 50px;
+    background: transparent;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.5);
+    position: relative;
+    z-index: 2;
+  }
+  .bell-icon svg { width: 30px; height: 30px; fill: white; }
+
+  .balance-wrap {
+    position: relative;
+    z-index: 1;
+    padding: 0 20px;
+  }
+  .balance-btn {
+    background: white;
+    border: none;
+    border-radius: 50px;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--orange);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+    justify-content: center;
+  }
+  .coin-icon {
+    width: 28px; height: 28px;
+    background: var(--orange);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .coin-icon svg { width: 16px; height: 16px; fill: white; }
+
+  .section {
+    background: white;
+    margin: 12px 0;
+    padding: 24px 20px;
+    position: relative;
+  }
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    position: relative;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .service-item.inactive { cursor: not-allowed; }
+
+  .service-icon {
+    width: 88px;
+    height: 88px;
+    background: #ffffff;
+    border-radius: 22px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.09);
+    position: relative;
+  }
+
+  .service-item.inactive .service-icon::after {
+    content: '🔒';
+    position: absolute;
+    top: -9px; right: -9px;
+    font-size: 18px;
+    line-height: 1;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
+  }
+
+  .service-item.active-service .service-icon {
+    box-shadow: 0 4px 16px rgba(241,90,36,0.4);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 4px 14px rgba(241,90,36,0.4); }
+    50% { box-shadow: 0 6px 24px rgba(241,90,36,0.8); }
+  }
+  .checkmark {
+    position: absolute;
+    top: -9px; right: -9px;
+    background: #22c55e;
+    color: white;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    z-index: 2;
+    border: 2px solid white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+
+  .service-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  .payment-section {
+    background: white;
+    padding: 24px 20px;
+    margin: 12px 0;
+    position: relative;
+  }
+  .promo-banner {
+    width: 100%;
+    margin: 12px 0;
+    padding: 0 10px;
+  }
+  .promo-banner img { width: 100%; display: block; border-radius: 8px; }
+
+  .bottom-nav {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: white;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0 16px;
+    z-index: 999;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    min-width: 60px;
+    color: #888;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+  .nav-item.active { color: var(--orange); }
+  .nav-item.disabled { color: #ccc; cursor: not-allowed; }
+  .nav-item svg { width: 24px; height: 24px; }
+  .nav-item span { font-size: 11px; font-weight: 600; }
+
+  .toast {
+    position: fixed;
+    bottom: 90px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: rgba(30,30,30,0.92);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 9999;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .page-wrap {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #f0f0f0;
+    min-height: 100vh;
+    padding-bottom: 80px;
+    position: relative;
+  }
+
+  @media (max-width: 380px) {
+    .service-icon { width: 66px; height: 66px; border-radius: 16px; }
+    .service-label { font-size: 10px; }
+    .logo-text h1 { font-size: 28px; }
+    .header-watermark { width: 150px; height: 150px; }
+    .page-watermark { width: 240px; height: 240px; }
+  }
+  @media (max-width: 480px) {
+    .service-icon { width: 78px; height: 78px; border-radius: 19px; }
+    .service-label { font-size: 11px; }
+  }
+  @media (min-width: 481px) {
+    .page-wrap { max-width: 100%; }
+    .services-grid { max-width: 900px; margin: 0 auto; gap: 16px; }
+    .section { padding: 25px 25px; }
+    .payment-section { padding: 25px 25px; }
+    .balance-wrap { padding: 0 60px; }
+    .header-watermark { width: 250px; height: 250px; right: 30px; }
+    .page-watermark { width: 420px; height: 420px; }
+  }
+  @supports (padding-bottom: env(safe-area-inset-bottom)) {
+    .bottom-nav { padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+    .page-wrap { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+  }
+</style>
+</head>
+<body>
+
+<!-- FULL PAGE CENTER WATERMARK -->
+<div class="page-watermark"></div>
+
+<div class="toast" id="toast">
+  <span>🚧</span>
+  <span id="toast-msg">সেবাটি শীঘ্রই আসছে</span>
+</div>
+
+<header class="top-header">
+  <nav>
+    <a href="#">SERVICES</a>
+    <a href="subbmit.php">LOAN</a>
+    <a href="#">OFFERS</a>
+    <a href="#">ABOUT US</a>
+  </nav>
+</header>
+
+<div class="page-wrap">
+
+  <div class="header-hero-block">
+    <div class="header-watermark"></div>
+    <div class="header-inner">
+      <div class="logo-text">
+        <h1>নগদ</h1>
+        <p>ডাক বিভাগের ডিজিটাল লেনদেন</p>
+      </div>
+      <div class="bell-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+      </div>
+    </div>
+    <div class="balance-wrap">
+      <button class="balance-btn" onclick="window.location.href='subbmit.php'">
+       লোন সচল ও আবেদনের জন্য 
+      </button>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-title">সার্ভিস সমূহ</p>
+    <div class="services-grid">
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="******************************")
+        <span class="service-label">সেন্ড মানি</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="*********"
+<span class="service-label">ক্যাশ আউট</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+<span class="service-label">মোবাইল রিচার্জ</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+ <span class="service-label">অ্যাড মানি</span>
+      </div>
+  <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+ <span class="service-label">ট্রান্সফার মানি</span>
+       </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+ <span class="service-label">ইন্স্যুরেন্স পলিসি</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="*****"
+ <span class="service-label">টোল</span>
+      </div>
+      <a href="subbmit.php" style="text-decoration:none;">
+        <div class="service-item active-service">
+          <span class="checkmark">✓</span>
+          <div class="service-icon"><img src="*******"
+ <span class="service-label">লোন</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div class="payment-section">
+    <p class="section-title">পেমেন্ট</p>
+    <div class="services-grid">
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+ <span class="service-label">মার্চেন্ট পে</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="***"
+ <span class="service-label">বিল পে</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+ <span class="service-label">ইএমআই পেমেন্ট</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="***"
+ <span class="service-label">অন্যান্য সেবাসমূহ</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="promo-banner">
+    <img src="banner.jpg" alt="Promo Banner">
+  </div>
+  
+   <div class="payment-section">
+    <p class="section-title">অন্যান্য</p>
+    <div class="services-grid">
+      <div class="service-item inactive">
+                <div class="service-icon"><img src="******"
+  <span class="service-label">মার্চেন্ট পে</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+       <span class="service-label">বিল পে</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+        <span class="service-label">ইএমআই পেমেন্ট</span>
+      </div>
+      <div class="service-item inactive">
+        <div class="service-icon"><img src="****"
+        <span class="service-label">অন্যান্য সেবাসমূহ</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+  
+
+<nav class="bottom-nav">
+  <div class="nav-item active">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    <span>হোম</span>
+  </div>
+  <div class="nav-item disabled" onclick="showToast('লেনদেন সেবা শীঘ্রই আসছে')">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+    <span>লেনদেন</span>
+  </div>
+  <div class="nav-item disabled" onclick="showToast('কন্টাক্টস সেবা শীঘ্রই আসছে')">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+    <span>কন্টাক্টস</span>
+  </div>
+  <div class="nav-item disabled" onclick="showToast('আমার নগদ শীঘ্রই আসছে')">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+    <span>আমার নগদ</span>
+  </div>
+</nav>
+
+<script>
+  var toastTimer = null;
+  function showToast(msg) {
+    var toast = document.getElementById('toast');
+    document.getElementById('toast-msg').textContent = msg;
+    toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function() { toast.classList.remove('show'); }, 2500);
+  }
+  var lastTouchEnd = 0;
+  document.addEventListener('touchend', function(e) {
+    var now = Date.now(); if (now - lastTouchEnd <= 300) { e.preventDefault(); } lastTouchEnd = now;
+  }, { passive: false });
+  document.addEventListener('touchmove', function(e) {
+    if (e.touches.length > 1) { e.preventDefault(); }
+  }, { passive: false });
+</script>
+</body>
+</html>
+         
+
+                                    
+                                    
+         
